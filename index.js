@@ -7,16 +7,23 @@ const card = boxen(`
 ${chalk.bold('Joshua Wu')} | Software Engineer
 ${chalk.bold('-'.repeat(40))}
 
-${chalk.bold('Github:')} https://github.com/jwu910
-${chalk.bold('LinkedIn:')} https://linkedin.com/in/wujoshua
-${chalk.bold('NPM:')} https://www.npmjs.com/~jwu910
-${chalk.bold('Portfolio:')} https://joshuawu.me
-`,
+// Comment out Josh's info
+// ${chalk.bold('Github:')} https://github.com/jwu910
+// ${chalk.bold('LinkedIn:')} https://linkedin.com/in/wujoshua
+// ${chalk.bold('NPM:')} https://www.npmjs.com/~jwu910
+// ${chalk.bold('Portfolio:')} https://joshuawu.me
 // ${chalk.bold('Schedule a Mentorship Call:')} https://adplist.org/mentors/joshua-wu?session=28642-11-with-josh-wu
+
+${chalk.bold('Github:')} https://github.com/Chau-Nguyen-Developer
+${chalk.bold('LinkedIn:')} https://www.linkedin.com/in/ngoc-chau-nguyen-cpp/
+${chalk.bold('Substack Blog:')} https://ngocchaun1.substack.com/
+
+${chalk.bold('Card: ')} npx chaunguyen
+`,
     {
-        borderColor: 'cyan',
+        borderColor: 'orange',
         borderStyle: 'double',
-        padding: 1,
+        padding: 2,
     }
 );
 
